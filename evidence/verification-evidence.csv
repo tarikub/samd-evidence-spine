@@ -1,0 +1,5 @@
+verification_id,control_or_flow_ref,test_type,artifact_ref,status,run_date_utc,owner
+VER-001,DF-001,integration_test,artifacts/verification/df-001-report.json,pass,2026-12-18T14:00:00Z,Quality Engineering
+VER-002,DF-002,penetration_test,artifacts/verification/api-boundary-summary.pdf,pass,2026-12-18T15:00:00Z,Product Security
+VER-003,DF-003,access_control_test,artifacts/verification/ops-access-results.json,pass,2026-12-18T16:00:00Z,Security Operations
+VER-004,DF-004,protocol_test,artifacts/verification/ble-link-check.json,pass,2026-12-18T17:00:00Z,Device Verification

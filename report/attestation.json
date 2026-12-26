@@ -1,0 +1,22 @@
+{
+  "bundle_sha256": "8622a8d4b07b5e0584c93def8c40c1a73406bd5274ef33fcd99bf0418b3223eb",
+  "gate_status": "PASS",
+  "generated_at_utc": "2026-12-24T02:44:24Z",
+  "input_sha256": {
+    "data-flow.csv": "ccf7d358c963a3395d653137eaac44b68697fd1e9b94bf813899128675134e40",
+    "postmarket-operations.csv": "c8501da3050053ac2e392b14477da4e2059c21716e18d261d3b10fa4d8ada5a5",
+    "release-context.json": "de01ab039a96f4922b2dff690f52799482813771c40e25de97e38325aec586ab",
+    "requirements.csv": "62e446d9e06e7e204479bed80672c216dda167c0592f82ebf56ff904a60907dd",
+    "sbom.csv": "a05d2198bbd7db2fb2e8b99f4f31e7977645c0b06d7209056224e19ef06cc24d",
+    "template:docs/ddp.md.tmpl": "a049cb97fa5fac6edb04118a637909be80ce8318cf9346acbde192afb34a38f1",
+    "trust-boundaries.csv": "8da0d1f20cc37e378e8cc5245dec8f1d0b4bb962e09d3d7b8fb9cd8db0a28272",
+    "unresolved-anomalies-triage.csv": "34319d86f2865c4eba3cf8f2a83bc3aafaf3b68101af817e4da08b4f073618e9",
+    "verification-evidence.csv": "028db4b0de83c39445570358f656844d2e6513927b4efb9769f2ac883a261f01"
+  },
+  "output_sha256": {
+    "DDP_RENDERED.md": "e5f8fc4889a3b30171bd3d59985acee535e1c962e863e6ce6a49f55f0259cee7",
+    "RELEASE_EVIDENCE_PACK.md": "a86ead6b934dd3e083ced8a4bc71d080b810f38729e3305c0afae3cfc2607a3d",
+    "validation-summary.txt": "6b0502221fdd3ea71fc976a5d44f12fe90e47c5e9bfcf4570d87dc81b577e729",
+    "waivers-and-exceptions.md": "593a90c75667834a43565aa582a02f8ccb657060ff83a3615a9c1f0ec6169d09"
+  }
+}

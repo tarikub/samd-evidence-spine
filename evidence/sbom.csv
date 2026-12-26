@@ -1,0 +1,6 @@
+component_id,name,version,supplier,component_type,end_of_support_date,kev_flag,vex_status,waiver_id
+COMP-001,Northstar Runtime,4.2.1,Fictional Systems Guild,application,2028-06-30,false,not_affected,
+COMP-002,Harbor TLS Library,3.8.0,Open Community Example,library,2027-12-31,false,not_affected,
+COMP-003,Meadow Device Kernel,6.1.4,Imaginary Kernel Works,operating_system,2029-03-31,false,under_investigation,
+COMP-004,Quartz Codec,2.4.7,Sample Components Cooperative,library,2027-09-30,false,affected,WAIVER-001
+COMP-005,Willow JSON Parser,1.9.2,Community Fiction Lab,library,2028-01-31,false,not_affected,

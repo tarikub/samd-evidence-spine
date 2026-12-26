@@ -1,0 +1,5 @@
+boundary_id,name,repo_scope,exposure,auth,data_max,waiver_id,owner
+TB-APP,Clinical Application,apps/clinical-client,Internet-facing,OIDC with MFA,Restricted health data,,Platform Security
+TB-CLOUD,Service API,services/device-api,Internet-facing,mTLS plus workload identity,Device identity and telemetry,,Cloud Engineering
+TB-EDGE,Connected Sensor Runtime,firmware/sensor-runtime,Local BLE,Per-device certificate,Configuration and therapy telemetry,,Device Engineering
+TB-OPS,Security Operations Console,apps/ops-console,Internal network,SSO with phishing-resistant MFA,Security events,,Security Operations

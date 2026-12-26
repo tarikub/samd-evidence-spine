@@ -1,0 +1,5 @@
+flow_id,from_boundary,to_boundary,protocol,data_class,controls,verified_ref
+DF-001,TB-EDGE,TB-APP,HTTPS,TherapyTelemetry,TLS1.3;device_auth;schema_validation,VER-001
+DF-002,TB-APP,TB-CLOUD,HTTPS,DeviceIdentity,TLS1.3;mTLS;least_privilege,VER-002
+DF-003,TB-APP,TB-OPS,HTTPS,SecurityEvents,TLS1.3;role_based_access;redaction,VER-003
+DF-004,TB-EDGE,TB-APP,BLE,ConfigurationData,pairing_code;encrypted_link;replay_protection,VER-004

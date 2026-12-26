@@ -1,0 +1,38 @@
+# Design and Development Plan (DDP) — {{SYSTEM_NAME}}
+
+- Document ID: {{DOC_ID}} (Rev {{DOC_REV}}, Release {{RELEASE_TAG}}, Commit {{COMMIT_SHA_SHORT}})
+- Regulatory Scope: {{REGULATORY_CONTEXT}}
+- Generated (UTC): {{COMPILED_UTC}} | Bundle SHA-256: {{BUNDLE_SHA256}}
+
+## 1. Intended Use & Scope
+{{INTENDED_USE_SUMMARY}}
+
+## 2. Architecture & Trust Boundaries
+- Diagram Ref: {{ARCH_DIAGRAM_REF}} (SHA-256: {{ARCH_DIAGRAM_SHA256}})
+
+```mermaid
+{{ARCHITECTURE_DIAGRAM_MERMAID}}
+```
+## 3. Design & Cybersecurity Requirements (From `evidence/requirements.csv`)
+{{REQUIREMENTS_TABLE_MD}}
+
+## 4. Evidence Spine Rollup (Compiled From evidence/*.csv)
+{{EVIDENCE_SUMMARY_TABLE_MD}}
+
+## 5. Open Exceptions & Waivers Requiring Sign-Off
+{{EXCEPTIONS_SUMMARY_MD}}
+
+## 6. Postmarket & CVD Commitments
+- CVD / Intake Channel: {{CVD_CHANNEL}}
+- Patch / Update SLA: {{PATCH_SLA}}
+- Baseline Comparison: vs {{BASELINE_TAG}} ({{DELTA_SUMMARY}}) (v1: git-based or manual diff)
+
+## 7. Approvals & Sign-Off
+| Role | Name | Approval / Signature Ref | Date (UTC) |
+| :--- | :--- | :--- | :--- |
+| Author / Engineering Lead | | | |
+| QA / Regulatory Affairs | | | |
+| Security Lead | | | |
+
+## 8. Non-Reliance Notice
+{{NON_RELIANCE_NOTICE}}

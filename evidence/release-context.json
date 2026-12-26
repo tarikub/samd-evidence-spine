@@ -1,0 +1,16 @@
+{
+  "doc_id": "DDP-REF-001",
+  "doc_rev": "1.0.0",
+  "system_name": "DentalShade Mixer Companion",
+  "regulatory_context": "FDA Section 524B / 510(k) cyber-device readiness reference",
+  "release_tag": "v1.0.0-ref",
+  "commit_sha_short": "a1b2c3d",
+  "baseline_tag": "v0.9.0-ref",
+  "intended_use_summary": "Fictional benchtop software utility that maps calibrated colorimeter readings to ceramic crown shade formulas for dental lab technicians.",
+  "arch_diagram_ref": "docs/architecture/lab-shade-context.svg",
+  "arch_diagram_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "cvd_channel": "security-advisories@example.invalid",
+  "patch_sla": "Critical/KEV within 7 days; High within 30 days",
+  "delta_summary": "Updated color-profile library lifecycle entries and verified WAIVER-001 linkage.",
+  "non_reliance_notice": "Reference wire format and drafting aid only; not legal advice, QMSR/ISO 13485 certification, or FDA clearance."
+}

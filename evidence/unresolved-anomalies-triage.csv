@@ -1,0 +1,5 @@
+anomaly_id,component_id,severity,summary,disposition,approval_status,waiver_id,target_fix_version,owner
+ANOM-001,COMP-003,low,Upstream kernel advisory under review,monitor,not_required,,6.1.5,Device Security
+ANOM-002,COMP-004,medium,Codec issue affects an unused optional image path,WAIVED_WITH_RATIONALE,APPROVED,WAIVER-001,2.4.8,Software Safety and Security
+ANOM-003,COMP-002,low,Dependency update available within supported window,remediate,approved,,3.8.1,Platform Engineering
+ANOM-004,,low,Release inventory includes no unresolved scanner critical findings,documented,not_required,,,

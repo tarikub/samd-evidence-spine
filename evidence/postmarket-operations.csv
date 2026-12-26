@@ -1,0 +1,5 @@
+operation_id,category,policy_ref,channel_or_sla,owner,last_reviewed_utc,status
+OPS-001,cvd,SEC-POL-012,security@example.invalid; acknowledge within 2 business days,Product Security,2026-12-15T00:00:00Z,active
+OPS-002,patch_cadence,OPS-POL-004,critical fixes assessed within 5 business days; monthly release train,Release Engineering,2026-12-15T00:00:00Z,active
+OPS-003,rollback_recovery,OPS-POL-009,restore prior signed release within 4 hours,Service Reliability,2026-12-15T00:00:00Z,active
+OPS-004,cybersecurity_labeling,LABEL-POL-003,release notes and device labeling update per approved change,Regulatory Affairs,2026-12-15T00:00:00Z,active
